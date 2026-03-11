@@ -1,0 +1,5 @@
+git add .
+git commit -m "birinchi versiya"
+git branch -M main
+git remote add origin https://github.com/SizningUzeringiz/ingener-uz.git
+git push -u origin main
